@@ -1,0 +1,19 @@
+5. Ma recommandation pour YOONDY
+Je te propose cet ordre d'installation :
+Phase 1 — Fondations
+1. Fortify
+2. Livewire
+3. Filament
+4. Spatie Permission
+5. Pest
+6. Laravel Pint
+7. SCSS
+
+Phase 2 — Fonctionnalités métier
+1. Intervention Image
+2. Spatie Activitylog
+3. Laravel Excel
+
+Phase 3 — Maintenance et exploitation
+1. Spatie Laravel Backup
+2. Larastan
